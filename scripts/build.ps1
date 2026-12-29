@@ -90,7 +90,7 @@ if ($Android) {
     # Gradle would still produce an APK, just an unsigned one, so check up front and say why.
     $signing = "$env:USERPROFILE\.keystores\recklessdriving-signing.properties"
     if (-not (Test-Path $signing)) {
-        throw "No release key: $signing is missing. The APK must be signed with the project's own key - see README, 'Android release key'."
+        throw "No release key: $signing is missing. The APK must be signed with the project's own key - see docs\DEVELOPMENT.md, 'Android release key'."
     }
 
     Push-Location "$Root\mobile\android"
