@@ -66,6 +66,8 @@ docs/*
 AGENTS.md
 # Not published either (owner, 2026-10-03): the changelog names the secret awards and how to get them.
 CHANGELOG.md
+# The plan too (owner, 2026-10-12): kept on disk and in the private backup.
+PLAN.md
 # The game's source isn't published either (owner, 2026-10-03): it names the secret awards. Releases ship the builds.
 carCrash.html
 
@@ -79,3 +81,6 @@ desktop.ini
 *.tmp
 *.bak
 *.log
+
+# Local tool settings, not published (owner, 2026-10-12)
+.claude/
